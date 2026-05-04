@@ -1,0 +1,112 @@
+/* 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hidden {
+    display: none !important;
+}
+
+/* 별 배경 */
+.backSky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    overflow: hidden;
+}
+
+/* 페이지별 설정 */
+body {
+    margin: 0;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* 게임 시작 전 후 메뉴 설정 */
+#menu, #restart-menu {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+button {
+    color: white;
+    border-radius: 8px;
+    background-color: black;
+    border: 3px solid #8215ff;
+    box-shadow: 0 0 15px rgb(181, 117, 246);
+    padding: 10px 20px;
+    margin: 2%;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 50%;
+    height: 10%;
+}
+
+utton:hover {
+    background-color: #8215ff;
+}
+
+/* 게임 설정 */
+#game-area {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.block {
+    position: absolute;
+    width: 200px;
+    height: 70px;
+    background-color: #C4FF00;
+    border: 1px solid white;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 1);
+}
+#game-info {
+    margin-left: 1%;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 50px;
+    font-family: "Jersey 10";
+}
+#restart-menu p {
+    color: white;
+    font-size: 60px;
+    font-family: "Jersey 10";
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* 모바일 화면일 때 크기 조정 */
+@media (max-width: 600px) {
+    .block {width: 70px;}
+    #game-info {
+        font-size: 15px;
+    }
+    #menu, #restart-menu {
+        padding: 15px;
+    }
+    #restart-menu p {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    button {font-size: 15px;}
+}

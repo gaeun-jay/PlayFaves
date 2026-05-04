@@ -1,0 +1,139 @@
+/* 별 배경 설정+페이지 body 설정 부분 */
+.backSky {
+  position: fixed; /* 화면에 고정, fixed로 하면 공간 점유하지 않고 다른 레이어에 영향 안 줌 */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh; 
+  z-index: -1; /* 콘텐츠 뒤에 배치, z 인덱스 조절해서 홈페이지 콘텐츠보다 뒤에 뜨게끔 배치*/
+  overflow: hidden;
+}
+body {
+  position: relative; /* 콘텐츠를 별 위로 띄움 */
+  z-index: 1; /* 별보다 위에 위치 */
+}
+
+/*헤더&푸터 설정 부분*/
+header {
+  margin-top: 1%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  text-align: center;
+  i {
+    font-size: 100px; 
+    color: white; 
+    background: linear-gradient(-180deg, #FFFFFF 20%, #C4FF00 94%);/*#C4FF00 흰색 -> 네온 초록 순으로 그라데이션 */
+    background-clip: text;
+    color: transparent;
+  }
+}
+.xi-bars {
+  margin-left: 2%;
+}
+.xi-profile-o {
+  margin-right: 2%;
+}
+/* .xi-star-o {
+  margin-right: 2%;
+}
+.xi-star {
+  margin-right: 2%;
+} */  /*프로필 아이콘에 적용하였는데 생각보다 디자인적으로 좋지 않아 제외 but 사용될 수 있으니 주석 처리*/
+footer {
+  margin: 3% 0 1% 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+
+
+/*페이지별 개별 설정*/
+.welcome {
+  font-family: "Jersey 10";
+  font-size: 120px;
+  /* color: #7EFF00; */
+  text-align: center;
+  background: linear-gradient(-180deg, #E9CDFF 20%, #9F2AFF 53%, #4E008D 94%);
+  background-clip: text;
+  color: transparent;
+}
+section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.section1 {
+  display: flex;
+  margin: 40px 0px 80px 0px;
+  border-radius: 50%;
+  box-shadow: 0 0 35px rgb(181, 117, 246);
+}
+#character1 {
+  width: 330px;
+}
+#character2 {
+  width: 350px;
+}
+#character3 {
+  width: 300px;
+}
+#character4 {
+  width: 260px;
+}
+.section2 {
+  margin-bottom: 50px;
+  width: 93%;
+  height: 680px; 
+  background-size: 70%; /* 슬라이드 이미지 width 값 지정 */
+  background-repeat: no-repeat; /* cover에서 width 조정으로 바꿨더니 이미지가 전체 슬라이드 크기에 맞게 반복되어 나타나서 해당 오류 방지를 위해 이미지 반복 금지 */
+  background-position: center;
+  border: 3px solid #8215ff;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgb(181, 117, 246);
+}
+.section3 {
+  display: flex;
+  flex-wrap: wrap; /* 줄 바꿈 */
+  gap: 50px; /* 이미지 간 간격 50px*/
+  justify-content: center; 
+}
+button {
+  border-radius: 8px;
+  background-color: black;
+  color: #ffffff;
+  width: 45%;
+  height: 300px;
+  font-family: "Jersey 10";
+  font-size: 100px;
+  border: 3px solid #8215ff;
+  box-shadow: 0 0 15px rgb(181, 117, 246);
+}
+button:hover {
+  box-shadow: 0 0 20px rgb(255, 255, 255);
+}
+
+/* 모바일 화면 일 때 크기 조정하는 부분 */
+@media (max-width: 600px) {
+  .welcome {font-size: 28px;}
+  .xi-bars {font-size: 35px;}
+  .xi-profile-o{font-size: 35px;}
+  .section1 {margin-bottom: 50px;}
+  .section2 {margin-bottom: 30px; height: 280px; background-size: 400px;}
+  #character1 {width: 100px;}
+  #character2 {width: 120px;}
+  #character3 {width: 90px;}
+  #character4 {width: 90px;}
+  .section3 {gap: 20px;}
+  button {height: 250px; font-size: 40px }
+  .footer1 {font-size: 8px;} /*footer 안에 글씨 크기 조정*/
+  .footer2 {font-size: 8px;}
+  .footer3 {font-size: 8px;}
+  .footer4 {font-size: 8px;}
+}

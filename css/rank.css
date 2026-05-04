@@ -1,0 +1,35 @@
+/* 별 배경 설정+페이지 body 설정 부분 */
+.backSky {
+    position: fixed;
+    /* 화면에 고정, fixed로 하면 공간 점유하지 않고 다른 레이어에 영향 안 줌 */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    /* 콘텐츠 뒤에 배치, z 인덱스 조절해서 홈페이지 콘텐츠보다 뒤에 뜨게끔 배치*/
+    overflow: hidden;
+}
+
+body {
+    position: relative;
+    /* 콘텐츠를 별 위로 띄움 */
+    z-index: 1;
+    /* 별보다 위에 위치 */
+}
+
+/*페이지 개별 설정*/
+h1 {
+    font-family: "Jersey 10";
+    font-size: 180px;
+    /* color: #7EFF00; */
+    text-align: center;
+    background: linear-gradient(-180deg, #E9CDFF 20%, #9F2AFF 53%, #4E008D 94%);
+    background-clip: text;
+    color: transparent;
+}
+/* 모바일 화면 일 때 크기 조정하는 부분 */
+@media (max-width: 600px) {
+    h1 {font-size: 33px;}
+    
+  }

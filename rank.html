@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/star.css">
+    <link rel="stylesheet" href="css/rank.css">
+    <link rel="icon" href="img/character1.png">
+    <title>PlayFaves</title>
+</head>
+<body>
+    <!-- 별 배경 -->
+    <div class="backSky">
+        <svg class="sky"></svg>
+    </div>
+
+    <h1>Rankings</h1>
+    <ul id="ranking-list"></ul>
+
+    <script>
+        // 랭킹 데이터를 서버에서 가져오기
+        fetch('get_rank.php')
+            .then(response => response.json())
+            .then(data => {
+                const rankingList = document.getElementById('ranking-list');
+                data.forEach((rank, index) => {
+                    const listItem = document.createElement('li');
+                    listItem.textContent = `Rank ${index + 1}: ${rank.name} - Time: ${rank.time}s, Accuracy: ${rank.accuracy}%`;
+                    rankingList.appendChild(listItem);
+                });
+            })
+            .catch(error => console.error('Error fetching rankings:', error));
+    </script>
+    <script src="js/star.js"></script> 
+</body>
+</html>

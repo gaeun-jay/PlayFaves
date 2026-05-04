@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/star.css">
+    <link rel="stylesheet" href="css/click.css">
+    <link rel="icon" href="img/character1.png">
+    <title>PlayFaves</title>
+</head>
+<body>
+    <!-- 별 배경 -->
+    <div class="backSky">
+        <svg class="sky"></svg>
+    </div>
+
+    <!-- 게임 -->
+    <div id="menu">
+        <button id="start-button">게임 시작</button>
+        <button id="back-button" onclick="history.back()">뒤로 가기</button>
+    </div>
+    
+    <div id="game-area" class="hidden">
+        <div id="shape">
+            <img src="" alt="game character">
+            <div class="number-overlay"></div>
+        </div>
+    </div>
+
+    <div id="restart-menu" class="hidden">
+        <button id="restart-button">다시 시작</button>
+        <button id="back-button-restart" onclick="history.back()">뒤로 가기</button>
+    </div>
+
+    <script src="js/star.js"></script>
+    <script src="js/click.js"></script>
+</body>
+</html>

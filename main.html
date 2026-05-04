@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/star.css"> <!-- 별 배경 css 파일 -->
+    <link rel="stylesheet" href="css/side.css"> <!--사이드바 css 파일-->
+    <link rel="stylesheet" href="css/main.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> <!--JQ 위한 min파일-->
+    <link rel="icon" href="img/character1.png">
+    <title>PlayFaves</title>
+</head>
+<body>
+    <!-- 별 배경 -->
+    <div class="backSky">
+        <svg class="sky"></svg>
+    </div>
+
+    <div id="mySidebar">
+        <div id="closeBtn" onclick="closeNav()">&times;</div>
+        <a href="#" id="menuTitle">Menu</a>
+        <a href="" class="menuItem">프로필</a> <!--구현X(나중에 캐릭터 다 만들고 할 것)-->
+        <a href="click.html" class="menuItem">연타 게임</a>
+        <a href="speed.html" class="menuItem">스피드 게임</a>
+        <a href="stack.html" class="menuItem">블럭 쌓기 게임</a> 
+        <a href="typing.html" class="menuItem">경쟁 타자 연습</a>
+        <a href="" class="menuItem">게임 방법</a> <!--구현X(시간 여유 있을 때 구현...)-->
+        <a href="" class="menuItem">캐릭터 소개</a> <!--구현X(시간 여유 있을 때 구현...)-->
+    </div>
+ 
+    <header>
+        <i class="xi-bars" onclick="openNav()"></i>
+        <span class="welcome">Welcome,</span>
+        <span class="welcome">Let's Play Game !</span>
+        <i class="xi-profile-o"></i>
+    </header>
+
+    <section>
+        <div class="section1">
+            <img id="character1" src="img/character1.png" alt="character">
+            <img id="character2" src="img/character2.png" alt="character">
+            <img id="character3" src="img/character3.png" alt="character">
+            <img id="character4" src="img/character4.png" alt="character">
+        </div>
+        <div class="section2">
+        </div>
+        <div class="section3">
+            <button onclick="location.href='click.html'">Click Game</button>
+            <button id="b2" onclick="location.href='speed.html'">Speed Game</button><!--버튼에 id 줄거면 button id="b2" 이런식으로 주면 됨-->
+            <button onclick="location.href='stack.html'">Stack Game</button>
+            <button onclick="location.href='typing.html'">Typing Practice</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer1">
+            © 2024 Jung Gaeun.
+        </div>
+        <div class="footer2">
+            Created for Web Programming Basics Final Project.
+        </div>
+        <div class="footer3">
+            Project Name: PlayFaves <!--좋아하는 것들을 즐긴다, 플레이하다 라는 뜻의 프로젝트명 or FavPlay-->
+        </div>
+        <div class="footer4">
+            Creation Period: September - December 2024
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script> <!--백그라운드 음악 재생 관련 스크립트-->
+    <script src="js/star.js"></script> <!-- 별 생성 스크립트 -->
+    <script src="js/slider.js"></script> <!--슬라이드 스크립트-->
+    <script src="js/side.js"></script> <!--사이드바 스크립트-->
+</body>
+</html>

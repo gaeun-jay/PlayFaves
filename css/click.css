@@ -1,0 +1,139 @@
+/* 초기화 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.hidden {
+  display: none !important;
+}
+/* 별 배경 */
+.backSky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+  
+}
+
+/* 페이지별 설정 */
+body {
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+/*게임 시작 전 후 메뉴 설정*/
+#menu {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 10;
+}
+button {
+  color: white;
+  border-radius: 8px;
+  background-color: black;
+  border: 3px solid #8215ff;
+  box-shadow: 0 0 15px rgb(181, 117, 246);
+  padding: 10px 20px;
+  margin: 2%;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 50%;
+  height: 10%;
+}
+
+button:hover {
+  background-color: #8215ff;
+}
+
+/* 게임 설정 */
+#game-area {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+/* 행성 설정 */
+#shape {
+  width: 500px;
+  height: 500px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.1s ease-in-out;
+}
+
+#shape img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.number-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  user-select: none;
+}
+
+/* Restart 메뉴 -> 거의 중복되기는 하는데 JS 로직의 명확성 때문에 restart용 메뉴 따로 사용*/
+#restart-menu {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 10;
+}
+
+/* 이미지 glow 효과 */
+.glow {
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.7));
+}
+
+/* 모바일 화면 일 때 크기 조정하는 부분 */
+@media (max-width: 600px) {
+  .backSky {
+    height: auto;
+    min-height: 100vh; /* 최소 높이를 화면 전체로 설정 */
+    width: 100vw; /* 너비를 화면 너비로 설정 */
+    background-size: cover; /* 배경이 화면을 가득 채우도록 */
+    background-position: center; /* 중앙에 맞춤 */
+    background-repeat: no-repeat; /* 반복 방지 */
+  }
+  #shape {
+      width: 300px;
+      height: 300px;
+  }
+  button {font-size: 15px;}
+}

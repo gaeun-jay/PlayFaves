@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/star.css">
+    <link rel="stylesheet" href="css/speed.css">
+    <link rel="icon" href="img/character1.png">
+    <title>PlayFaves</title>
+</head>
+<body>
+    <!-- 별 배경 -->
+    <div class="backSky">
+        <svg class="sky"></svg>
+    </div>
+
+    <!-- 게임 시작 메뉴 -->
+    <div id="menu">
+        <button id="start-button">게임 시작</button>
+        <button id="back-button">뒤로 가기</button>
+    </div>
+
+    <!-- 게임 영역 -->
+    <canvas id="game-canvas" class="hidden"></canvas>
+
+    <!-- 재시작 메뉴 -->
+    <div id="restart-menu" class="hidden">
+        <p class="message"></p>
+        <button id="restart-button">다시 시작</button>
+        <button id="back-button">뒤로 가기</button>
+    </div>
+
+    <script src="js/star.js"></script>
+    <script src="js/speed.js"></script>
+</body>
+</html>
