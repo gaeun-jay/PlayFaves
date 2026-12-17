@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./game.gif" alt="PlayFaves demo" width="600"/>
+  <img src="./game.gif" alt="PlayFaves demo"/>
 </div>
 
 # PlayFaves
